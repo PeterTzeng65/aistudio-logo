@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI專業人像創作應用程式",
+  "description": "一個使用Gemini AI的應用程式，可以將您上傳的照片根據文字提示轉換為專業級人像照片。",
+  "requestFramePermissions": []
+}
